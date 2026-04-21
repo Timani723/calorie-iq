@@ -1,56 +1,80 @@
-# Welcome to your Expo app 👋
+# Calorie-IQ 🍎
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**A Modern Nutrition & Calorie Tracking Mobile Application**
 
-## Get started
+Calorie-IQ is a high-performance mobile application built with **React Native** and **Expo SDK 55**. It enables users to track daily caloric intake and macro-nutrient breakdowns (Protein, Carbs, and Fats) with a focus on speed, offline availability, and data privacy.
 
-1. Install dependencies
+## 📱 Screenshots
 
+<p align="center">
+  <img src="./assets/screenshots/Home.png" width="30%" />
+  <img src="./assets/screenshots/Add-meal.png" width="30%" />
+  <img src="./assets/screenshots/All-meals.png" width="30%" />
+  <img src="./assets/screenshots/Share-meals.png" width="30%" />
+</p>
+
+## 🎬 Demo Video
+
+See the app in action! Click the link below to watch the walkthrough:
+
+> **[Watch the Calorie-IQ Demo Video](https://drive.google.com/file/d/11BxhgVScOImwdhJJO_vfKUf014VEOsEI/view?usp=sharing)**
+
+## ✨ Key Features
+
+- **Detailed Meal Logging:** Track meal names, calorie counts, and full macro-nutrient profiles.
+- **Real-time Progress:** Dynamic dashboard showing daily totals and macro breakdowns.
+- **Smart History Management:** Review past entries with long-press delete functionality and full history clearing.
+- **Local-First Architecture:** Persistent storage using `AsyncStorage` ensures data is available 100% offline.
+- **Type-Safe Implementation:** Developed using TypeScript for robust error handling and developer productivity.
+
+## 🛠️ Technical Stack
+
+- **Framework:** React Native (v0.83.4)
+- **Runtime:** Expo (SDK 55)
+- **Navigation:** Expo Router (File-based routing)
+- **State & Persistence:** @react-native-async-storage/async-storage
+- **Language:** TypeScript
+- **UI Components:** Native components with shared global styling.
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (Latest LTS)
+- Expo Go app (on mobile) or Android/iOS Emulator
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Timani723/calorie-iq.git
+   ```
+2. Install dependencies:
    ```bash
    npm install
    ```
-
-2. Start the app
-
+3. Start the development server:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 🏗️ Project Structure
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+The project follows a modular and clean architecture:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- `/src/app`: Application entry points and routing via Expo Router.
+- `/src/components`: Reusable UI components.
+- `/src/storage`: Data persistence layer (AsyncStorage abstraction).
+- `/src/styles`: Centralized global theme and styling.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 📬 Contact & Links
 
-```bash
-npm run reset-project
-```
+Developed by **[Timani]**
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- **LinkedIn:** [timani-abubakar](https://www.linkedin.com/in/timani-abubakar/)
+- **GitHub:** [Timani723](https://github.com/Timani723)
+- **Project Repository:** [Calorie-IQ](https://github.com/Timani723/calorie-iq)
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+*Feel free to reach out for collaboration or inquiries regarding mobile development.*
